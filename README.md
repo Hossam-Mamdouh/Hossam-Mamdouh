@@ -1,55 +1,50 @@
-# 👋 Hi, I'm Hossam Mamdouh
+# Hi, I'm Hossam Mamdouh 👋
 
-## 👀 About Me
-- 🔧 **Embedded Systems Engineer**
-- 💡 Passionate about **microcontrollers, IoT systems, and hardware–software integration**
-- 🚀 Driven to design reliable, efficient, and scalable embedded solutions
-- 📡 Interested in real-world applications of embedded systems and IoT
+### Embedded Systems Engineer · IoT Developer · PCB Designer
 
-## 🌱 Currently Learning
-- Advanced Microcontroller Programming  
-- ESP32 & ESP8266 Advanced Applications  
-- Real-Time Operating Systems (RTOS)  
-- IoT Platforms, Cloud Integration & Data Visualization  
+I turn ideas into practical embedded products—from firmware and electronics to connected systems and production-minded PCB design. I’m an Electronics and Communications Engineering graduate based in Cairo, Egypt, and I work with clients to build reliable prototypes and embedded solutions.
 
-## 🛠️ Skills & Technical Stack
+[Portfolio](https://hossam-mamdouh.github.io/) · [Upwork](https://www.upwork.com/freelancers/~014bb97d4d3ca642b9) · [Email](mailto:hossam.mamdouh.amin96@gmail.com)
 
-### 🔌 Embedded & Firmware
-- Embedded C / C++
-- Microcontrollers: **AVR, PIC, STM32, Arduino, ESP32, ESP8266**
-- Sensors & Actuators Integration
-- Real-Time Systems
+## What I Do
 
-### 🧠 Communication Protocols
-- UART, I2C, SPI  
-- MODBUS RTU  
-- CAN Bus  
+- **Embedded firmware:** Embedded C/C++, low-level device control, debugging, and hardware–software integration.
+- **IoT systems:** Sensor acquisition, Wi-Fi-connected devices, monitoring, automation, and control.
+- **PCB design:** Schematic capture, board layout, and prototype-to-production handoff.
+- **Circuit design and simulation:** Design validation and iteration with common simulation tools.
 
-### 🧩 IoT & Cloud Platforms
-- Arduino IoT Cloud  
-- Blynk  
-- ThingSpeak  
-- Cayenne  
-- MQTT (Mosquitto, HiveMQ)  
-- Firebase Realtime Database  
-- AWS IoT Core  
+## Selected Projects
 
-### 🖥️ PCB Design Tools
-- Altium Designer  
-- EasyEDA  
-- KiCad  
-- Autodesk Eagle  
+### IoT-Based ECG Monitoring System
+An ESP32 and AD8232-based system for ECG signal capture and remote health-monitoring scenarios, designed with room for cloud-connected expansion.
 
-## 📫 Contact Me
-- 📱 **Mobile:** +20 01125209515  
-- 📧 **Email:** hossam.mamdouh.amin96@gmail.com  
+### Water Level Monitoring and Control Board
+An ESP32-based control board with an LCD, alarms, LED indicators, and relay output for water-level monitoring and pump or valve control.
 
----
+### Hand Gesture-Controlled Car
+A wireless robotics project using an accelerometer-equipped glove, Arduino Pro Mini, RF communication, motor control, and obstacle sensing.
 
-⭐ Feel free to explore my repositories, check out my projects, and reach out for collaboration or opportunities!
+[Explore more projects on my portfolio →](https://hossam-mamdouh.github.io/portfolio.html)
 
+## Skills & Tools
 
-<!---
-Hossam-Mamdouh/Hossam-Mamdouh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Microcontrollers:** AVR, PIC, 8051, STM32, ARM Cortex-M, MSP430, ESP32, ESP8266, Arduino  
+**Languages:** Embedded C/C++, Assembly  
+**Protocols:** UART, I²C, SPI, MODBUS RTU, CAN, MQTT  
+**PCB design:** Altium Designer, KiCad, EasyEDA, Autodesk Eagle  
+**Circuit design & simulation:** Proteus, Tinkercad, Fritzing, Wokwi  
+**IoT platforms:** Arduino IoT Cloud, Blynk, ThingSpeak, Cayenne, Firebase Realtime Database, AWS IoT Core, Mosquitto, HiveMQ
+
+## Experience & Education
+
+- **Freelance Embedded Systems Engineer** · 2022–present
+- **Senior Embedded Systems Engineer, Geneina** · 2024–2026
+- **B.Eng. in Electronics and Communications Engineering** · 2014–2019
+
+## Contact Me
+
+- **Email:** [hossam.mamdouh.amin96@gmail.com](mailto:hossam.mamdouh.amin96@gmail.com)
+- **Mobile:** +20 01125209515
+- **Location:** Cairo, Egypt
+
+Feel free to explore my repositories and [portfolio](https://hossam-mamdouh.github.io/). I’m open to embedded, IoT, and PCB design collaborations.
