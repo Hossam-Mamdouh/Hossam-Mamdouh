@@ -2,7 +2,7 @@
 
 ### Embedded Systems Engineer · IoT Developer · PCB Designer
 
-I turn ideas into practical embedded products—from firmware and electronics to connected systems and production-minded PCB design. I’m an Electronics and Communications Engineering graduate based in Cairo, Egypt, and I work with clients to build reliable prototypes and embedded solutions.
+I turn ideas into practical embedded products—from firmware and electronics to connected systems and production-minded PCB design. I’m an Electronics and Communications Engineering graduate based in Cairo, Egypt, and I partner with clients to deliver reliable embedded systems prototypes and production-ready solutions, from requirements and hardware integration to firmware, testing, and deployment.
 
 [Portfolio](https://hossam-mamdouh.github.io/) · [Upwork](https://www.upwork.com/freelancers/~014bb97d4d3ca642b9) · [Fiverr](https://www.fiverr.com/sellers/hossam_elsayed/) · [WhatsApp](https://wa.me/201125209515) · [Email](mailto:hossam.mamdouh.amin96@gmail.com)
 
@@ -17,31 +17,28 @@ I turn ideas into practical embedded products—from firmware and electronics to
 
 ### Industrial IoT Controller
 
-Industrial IoT controller project for connected monitoring and control applications.
+Designed an ESP32-based Industrial IoT Controller with Wi-Fi, industrial analog/digital inputs, 6 relay outputs, USB-C programming, onboard power management, protection circuits, and isolated RS-485 communication.
 
-[View repository](https://github.com/Hossam-Mamdouh/Industrial_IoT_Controller)
+### Industrial Motor Controller
 
-### Industrial MotorController
-
-Industrial motor control project for embedded motor-management and automation applications.
-
-[View repository](https://github.com/Hossam-Mamdouh/Industrial_Motor_Controller)
+Designed an STM32-based industrial motor controller PCB featuring servo motor control with encoder feedback, two DC motor channels with limit switches, and 24V relay outputs.
+Includes isolated RS485 communication, isolated relay power supply, USB-C connectivity, SWD programming/debugging, and integrated power management.
 
 ### Fertigation System for Greenhouses
 
-Designed and developed an embedded control system for automated nutrient dosing and irrigation, integrating MCU-based control, sensors, relay-driven actuators, and real-time telemetry.
+Designed and developed an end-to-end embedded system for automated nutrient dosing and irrigation, integrating MCU-based control, sensors, relay-driven actuators, OTA functionality, and real-time cloud telemetry.
 
 ### Climate Monitoring & Control for Greenhouses
 
-Led end-to-end embedded development, spanning system architecture, hardware and sensor integration, MCU firmware, automated climate control, cloud telemetry, testing, and field deployment.
+Led end-to-end embedded development, spanning system architecture, hardware and sensor integration, MCU firmware, automated climate control, cloud telemetry, OTA functionality, testing, and field deployment.
 
 ### IoT-Based ECG Monitoring System
 
 An ESP32 and AD8232-based system for ECG signal capture and remote health-monitoring scenarios, designed with room for cloud-connected expansion.
 
-### Water Level Monitoring and Control Board
+### Dual-Axis Solar Tracker
 
-An ESP32-based control board with an LCD, alarms, LED indicators, and relay output for water-level monitoring and pump or valve control.
+Designed and developed an end-to-end embedded system integrating light-sensor feedback, MPPT, BMS, battery protection, control algorithms, and motor actuation to optimize panel positioning and increase solar energy harvesting efficiency by 49%, compared to stationary solar panels.
 
 ### Hand Gesture-Controlled Car
 
@@ -51,24 +48,31 @@ A wireless robotics project using an accelerometer-equipped glove, Arduino Pro M
 
 ## Skills & Tools
 
-**Microcontrollers:** AVR, PIC, 8051, STM32, ARM Cortex-M, MSP430, ESP32, ESP8266, Arduino  
-**Languages:** Embedded C/C++, Assembly  
-**Protocols:** UART, I²C, SPI, MODBUS RTU, CAN, MQTT  
-**PCB design:** Altium Designer, KiCad, EasyEDA, Autodesk Eagle  
-**Circuit design and simulation:** Proteus, Tinkercad, Fritzing, Wokwi  
-**IoT platforms:** Arduino IoT Cloud, Blynk, ThingSpeak, Cayenne, Firebase Realtime Database, AWS IoT Core, Mosquitto, HiveMQ
+**Microcontrollers:** AVR, PIC, 8051, STM32, MSP430, ESP32, ESP8266, Arduino
+**Languages:** Embedded C/C++, Assembly
+**MCUs & Frameworks:** VS Code, ESP-IDF, STM32CubeMX, Arduino IDE, Microchip Studio, MPLAB X IDE
+**Protocols:** UART, I²C, SPI, MODBUS RTU, CAN, MQTTS, HTTPS
+**PCB design:** Altium Designer, KiCad, EasyEDA, Autodesk Eagle
+**Circuit design and simulation:** Proteus, Tinkercad, Fritzing, Wokwi
+**IoT platforms:** AWS IoT Core, Arduino IoT Cloud, Blynk, ThingSpeak, Cayenne, Firebase Realtime Database, Mosquitto, HiveMQ
+**Development & Collaboration:** Git, GitHub, GitHub Actions, Jira, Slack, ClickUp
+**Testing & Debugging:** JTAG, SWD, ULINK Pro, SEGGER J-Link, Oscilloscope, Logic Analyzer, Multimeters
+**CI/CD:** GitHub Actions, Automated Builds, Firmware Compilation, Automated Testing, Build & Release Pipelines
+**Hardware & Manufacturing:** PCB Prototyping, Assembly, Soldering, Rework, Hardware Debugging
 
-## Experience & Education
+## Experience
 
 - **Freelance Embedded Systems Engineer** · 2022–present
 - **Senior Embedded Systems Engineer, Geneina** · 2024–2026
-- **B.Eng. in Electronics and Communications Engineering** · 2014–2019
+- **Electronics Maintenance Engineer at Giza Spinning & Weaving Co.** · 2022–2023
+
+## Education
+- **B.Eng., Electronics and Communications Engineering from Alexandria University** · 2014–2019
 
 ## Contact Me
 
 - **Email:** [hossam.mamdouh.amin96@gmail.com](mailto:hossam.mamdouh.amin96@gmail.com)
 - **WhatsApp:** [Chat on WhatsApp](https://wa.me/201125209515)
-- **Fiverr:** [hossam_elsayed](https://www.fiverr.com/sellers/hossam_elsayed/)
 - **Mobile:** +20 01125209515
 - **Location:** Cairo, Egypt
 
