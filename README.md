@@ -48,17 +48,17 @@ A wireless robotics project using an accelerometer-equipped glove, Arduino Pro M
 
 ## Skills & Tools
 
-**Microcontrollers:** AVR, PIC, 8051, STM32, MSP430, ESP32, ESP8266, Arduino
-**Languages:** Embedded C/C++, Assembly
-**MCUs & Frameworks:** VS Code, ESP-IDF, STM32CubeMX, Arduino IDE, Microchip Studio, MPLAB X IDE
-**Protocols:** UART, I²C, SPI, MODBUS RTU, CAN, MQTTS, HTTPS
-**PCB design:** Altium Designer, KiCad, EasyEDA, Autodesk Eagle
-**Circuit design and simulation:** Proteus, Tinkercad, Fritzing, Wokwi
-**IoT platforms:** AWS IoT Core, Arduino IoT Cloud, Blynk, ThingSpeak, Cayenne, Firebase Realtime Database, Mosquitto, HiveMQ
-**Development & Collaboration:** Git, GitHub, GitHub Actions, Jira, Slack, ClickUp
-**Testing & Debugging:** JTAG, SWD, ULINK Pro, SEGGER J-Link, Oscilloscope, Logic Analyzer, Multimeters
-**CI/CD:** GitHub Actions, Automated Builds, Firmware Compilation, Automated Testing, Build & Release Pipelines
-**Hardware & Manufacturing:** PCB Prototyping, Assembly, Soldering, Rework, Hardware Debugging
+- **Microcontrollers:** AVR, PIC, 8051, STM32, MSP430, ESP32, ESP8266, Arduino
+- **Languages:** Embedded C/C++, Assembly
+- **MCUs & Frameworks:** VS Code, ESP-IDF, STM32CubeMX, Arduino IDE, Microchip Studio, MPLAB X IDE
+- **Protocols:** UART, I²C, SPI, MODBUS RTU, CAN, MQTTS, HTTPS
+- **PCB design:** Altium Designer, KiCad, EasyEDA, Autodesk Eagle
+- **Circuit design and simulation:** Proteus, Tinkercad, Fritzing, Wokwi
+- **IoT platforms:** AWS IoT Core, Arduino IoT Cloud, Blynk, ThingSpeak, Cayenne, Firebase Realtime Database, Mosquitto, HiveMQ
+- **Development & Collaboration:** Git, GitHub, GitHub Actions, Jira, Slack, ClickUp
+- **Testing & Debugging:** JTAG, SWD, ULINK Pro, SEGGER J-Link, Oscilloscope, Logic Analyzer, Multimeters
+- **CI/CD:** GitHub Actions, Automated Builds, Firmware Compilation, Automated Testing, Build & Release Pipelines
+- **Hardware & Manufacturing:** PCB Prototyping, Assembly, Soldering, Rework, Hardware Debugging
 
 ## Experience
 
