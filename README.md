@@ -2,7 +2,7 @@
 
 ### Embedded Systems Engineer · IoT Developer · PCB Designer
 
-I turn ideas into practical embedded products—from firmware and electronics to connected systems and production-minded PCB design. I’m an Electronics and Communications Engineering graduate based in Cairo, Egypt, and I partner with clients to deliver reliable embedded systems prototypes and production-ready solutions, from requirements and hardware integration to firmware, testing, and deployment.
+I turn ideas into practical embedded products—from firmware and electronics to connected systems and production-minded PCB design. I’m an Electronics and Communications Engineering graduate based in Cairo, Egypt, and I partner with clients to deliver reliable embedded-systems prototypes and production-ready solutions, from requirements and hardware integration through firmware, testing, and deployment.
 
 [Portfolio](https://hossam-mamdouh.github.io/) · [Upwork](https://www.upwork.com/freelancers/~014bb97d4d3ca642b9) · [Fiverr](https://www.fiverr.com/sellers/hossam_elsayed/) · [WhatsApp](https://wa.me/201125209515) · [Email](mailto:hossam.mamdouh.amin96@gmail.com)
 
@@ -15,14 +15,14 @@ I turn ideas into practical embedded products—from firmware and electronics to
 
 ## Selected Projects
 
-### Industrial IoT Controller
+### ESP32-based Industrial IoT Controller
 
 Designed an ESP32-based Industrial IoT Controller with Wi-Fi, industrial analog/digital inputs, 6 relay outputs, USB-C programming, onboard power management, protection circuits, and isolated RS-485 communication.
 
-### Industrial Motor Controller
+### STM32-based Industrial Motor Controller
 
 Designed an STM32-based industrial motor controller PCB featuring servo motor control with encoder feedback, two DC motor channels with limit switches, and 24V relay outputs.
-Includes isolated RS485 communication, isolated relay power supply, USB-C connectivity, SWD programming/debugging, and integrated power management.
+Includes isolated RS-485 communication, isolated relay power supply, USB-C connectivity, SWD programming/debugging, and integrated power management.
 
 ### Fertigation System for Greenhouses
 
@@ -48,14 +48,15 @@ A wireless robotics project using an accelerometer-equipped glove, Arduino Pro M
 
 ## Skills & Tools
 
-- **Microcontrollers:** AVR, PIC, 8051, STM32, MSP430, ESP32, ESP8266, Arduino
-- **Languages:** Embedded C/C++, Assembly
-- **MCUs & Frameworks:** VS Code, ESP-IDF, STM32CubeMX, Arduino IDE, Microchip Studio, MPLAB X IDE
+- **Microcontrollers:** AVR, PIC, 8051, STM32, MSP430, NXP, ESP32, ESP8266, Arduino
+- **Programming Languages:** Embedded C/C++, Assembly, Python
+- **MCUs & Frameworks:** VS Code, PlatformIO, ESP-IDF, STM32CubeMX, Arduino IDE, Microchip Studio, MPLAB X IDE, Keil uVision
 - **Protocols:** UART, I²C, SPI, MODBUS RTU, CAN, MQTTS, HTTPS
 - **PCB design:** Altium Designer, KiCad, EasyEDA, Autodesk Eagle
 - **Circuit design and simulation:** Proteus, Tinkercad, Fritzing, Wokwi
 - **IoT platforms:** AWS IoT Core, Arduino IoT Cloud, Blynk, ThingSpeak, Cayenne, Firebase Realtime Database, Mosquitto, HiveMQ
-- **Development & Collaboration:** Git, GitHub, GitHub Actions, Jira, Slack, ClickUp
+- **Development & Collaboration:** Git, GitHub, GitHub Actions, Jira, Confluence, Slack, ClickUp, Notion
+- **RTOS:** FreeRTOS, Zephyr, task scheduling, multitasking, queues, semaphores, mutexes, software timers
 - **Testing & Debugging:** JTAG, SWD, ULINK Pro, SEGGER J-Link, Oscilloscope, Logic Analyzer, Multimeters
 - **CI/CD:** GitHub Actions, Automated Builds, Firmware Compilation, Automated Testing, Build & Release Pipelines
 - **Hardware & Manufacturing:** PCB Prototyping, Assembly, Soldering, Rework, Hardware Debugging
