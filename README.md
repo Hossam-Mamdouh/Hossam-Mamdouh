@@ -1,6 +1,6 @@
 # Hi, I'm Hossam Mamdouh 👋
 
-### Embedded Systems Engineer · IoT Developer · PCB Designer
+### Embedded Systems Engineer · Hardware Engineer · IoT Engineer
 
 I turn ideas into practical embedded products—from firmware and electronics to connected systems and production-minded PCB design. I’m an Electronics and Communications Engineering graduate based in Cairo, Egypt, and I partner with clients to deliver reliable embedded-systems prototypes and production-ready solutions, from requirements and hardware integration through firmware, testing, and deployment.
 
@@ -34,7 +34,7 @@ Led end-to-end embedded development, spanning system architecture, hardware and 
 
 ### IoT-Based ECG Monitoring System
 
-An ESP32 and AD8232-based system for ECG signal capture and remote health-monitoring scenarios, designed with room for cloud-connected expansion.
+An ESP32- and AD8232-based system for ECG signal capture and remote health monitoring, designed with room for cloud-connected expansion.
 
 ### Dual-Axis Solar Tracker
 
@@ -51,9 +51,11 @@ A wireless robotics project using an accelerometer-equipped glove, Arduino Pro M
 - **Microcontrollers:** AVR, PIC, 8051, STM32, MSP430, NXP, ESP32, ESP8266, Arduino
 - **Programming Languages:** Embedded C/C++, Assembly, Python
 - **MCUs & Frameworks:** VS Code, PlatformIO, ESP-IDF, STM32CubeMX, Arduino IDE, Microchip Studio, MPLAB X IDE, Keil uVision
-- **Protocols:** UART, I²C, SPI, MODBUS RTU, CAN, MQTTS, HTTPS
-- **PCB design:** Altium Designer, KiCad, EasyEDA, Autodesk Eagle
-- **Circuit design and simulation:** Proteus, Tinkercad, Fritzing, Wokwi
+- **Communication Protocols:** UART, I²C, SPI, MODBUS RTU, CAN
+- **Wireless Communication:** Wi-Fi, Zigbee, LoRa, LoRaWAN
+- **IoT Connectivity** MQTT, MQTTS, HTTPS
+- **PCB design:** Altium Designer, KiCad, EasyEDA, Autodesk Fusion
+- **Circuit design and simulation:** Proteus, Tinkercad, Fritzing, Wokwi, Simulink
 - **IoT platforms:** AWS IoT Core, Arduino IoT Cloud, Blynk, ThingSpeak, Cayenne, Firebase Realtime Database, Mosquitto, HiveMQ
 - **Development & Collaboration:** Git, GitHub, GitHub Actions, Jira, Confluence, Slack, ClickUp, Notion
 - **RTOS:** FreeRTOS, Zephyr, task scheduling, multitasking, queues, semaphores, mutexes, software timers
@@ -77,4 +79,4 @@ A wireless robotics project using an accelerometer-equipped glove, Arduino Pro M
 - **Mobile:** +20 01125209515
 - **Location:** Cairo, Egypt
 
-Feel free to explore my repositories and [portfolio](https://hossam-mamdouh.github.io/). I’m open to embedded, IoT, and PCB design collaborations.
+Feel free to explore my repositories and [portfolio](https://hossam-mamdouh.github.io/). I welcome collaboration opportunities in embedded systems, IoT solutions, and PCB design.
